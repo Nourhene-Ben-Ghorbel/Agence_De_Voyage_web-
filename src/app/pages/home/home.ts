@@ -5,6 +5,7 @@ import { WhyChooseUs } from '../../components/why-choose-us/why-choose-us';
 import { Testimonials } from '../../components/testimonials/testimonials';
 import { NewsletterCta } from '../../components/newsletter-cta/newsletter-cta';
 import {Footer} from '../../components/footer/footer';
+import { Navbar } from '../../components/navbar/navbar';
 
 @Component({
   selector: 'app-home',
@@ -14,7 +15,8 @@ import {Footer} from '../../components/footer/footer';
     WhyChooseUs,
     Testimonials,
     NewsletterCta,
-    Footer
+    Footer,
+    Navbar
   ],
   templateUrl: './home.html',
   styleUrl: './home.css',
